@@ -99,7 +99,7 @@ nav ul li a {
     cursor: pointer;
 }
 
-#dark-mode-toggle:hover, #dark-mode-toggle:focus {
+#dark-mode-toggle:hover, #dark-mode-toggle:active {
     font-size: 1.5rem;
 }
 

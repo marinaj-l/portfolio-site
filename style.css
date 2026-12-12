@@ -41,7 +41,7 @@ a:link {
 }
 
 a:visited {
-    color:var(--secondary)
+    color:var(--highlight)
 }
 
 a:hover, a:focus {

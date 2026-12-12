@@ -236,7 +236,7 @@ Output: Updated style.css so the toggle button stays within the nav item on smal
     #projects {
         display: grid;
         grid-column: 1 / -1;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 8px;
     }
 

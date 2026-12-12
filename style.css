@@ -88,7 +88,7 @@ nav ul li a {
 }
 
 #dark-mode-toggle {
-    background: var(--highlight);
+    background: #3698E2;
     color: var(--primary-text);
     border: none;
     padding: 0.5rem 1rem;

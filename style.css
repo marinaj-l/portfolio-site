@@ -6,6 +6,7 @@
     --highlight: #279AF1;
     --page-margin: 2rem;
     --toggle-bg: #2075B6;
+    --card-bg: #0F4F5C;
 }
 
 [dark-mode="dark"] {
@@ -15,6 +16,7 @@
     --secondary: #151414;
     --highlight: #156D7F;
     --toggle-bg: #156D7F;
+    --card-bg: #2b2b29;
 }
 /* AI disclosure:
 Prompt used: Editing only style.css, please make the scrollbar function from PageBar.js automatically switch color to --highlight (in :root selector) when the button defined in dark-mode.js is pressed, and allow it to be switched back to light mode as well.
@@ -142,6 +144,13 @@ header {
 
 main {
     margin: 0 var(--page-margin);
+}
+
+#project1, #project2 {
+    background: var(--card-bg);
+    padding: 1rem;
+    border-radius: 10px;
+    border: 2px solid var(--highlight);
 }
 
 #projects article h3 {
